@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Alcohol Consumption Predictor</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Beer Servings Predictor</h1>
+
+        <p>
+            Predict Total Litres of Pure Alcohol Consumption
+        </p>
+
+        <div class="charts">
+
+            <img src="/static/images/distribution.png">
+
+            <img src="/static/images/continent.png">
+
+        </div>
+
+        <form action="/predict" method="POST">
+
+            <label>Country</label>
+
+            <select name="country" required>
+                {% for country in countries %}
+                <option value="{{ country }}">
+                    {{ country }}
+                </option>
+                {% endfor %}
+            </select>
+
+            <label>Continent</label>
+
+            <select name="continent" required>
+                {% for continent in continents %}
+                <option value="{{ continent }}">
+                    {{ continent }}
+                </option>
+                {% endfor %}
+            </select>
+
+            <label>Beer Servings</label>
+
+            <input type="number"
+                name="beer_servings"
+                min="0"
+                required>
+
+            <label>Spirit Servings</label>
+
+            <input type="number"
+                name="spirit_servings"
+                min="0"
+                required>
+
+            <label>Wine Servings</label>
+
+            <input type="number"
+                name="wine_servings"
+                min="0"
+                required>
+
+            <button type="submit">
+                Predict
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

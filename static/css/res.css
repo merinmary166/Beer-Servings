@@ -1,0 +1,31 @@
+body{
+    background:#f4f4f4;
+    font-family:Arial,sans-serif;
+}
+
+.result-box{
+    width:50%;
+    margin:auto;
+    margin-top:100px;
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+}
+
+h1{
+    color:#333;
+}
+
+h2{
+    color:green;
+    font-size:40px;
+}
+
+a{
+    text-decoration:none;
+    background:#007bff;
+    color:white;
+    padding:10px 20px;
+    border-radius:5px;
+}
